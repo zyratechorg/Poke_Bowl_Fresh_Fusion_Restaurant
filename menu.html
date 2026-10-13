@@ -29,6 +29,7 @@
         <a class="nav-link" href="index.html">Home 1</a>
         <a class="nav-link" href="home2.html">Home 2</a>
         <a class="nav-link active" href="menu.html">Menu</a>
+        <a class="nav-link" href="about.html">About</a>
         <a class="nav-link" href="nutrition.html">Nutrition</a>
         <a class="nav-link" href="locations.html">Locations</a>
         <div class="nav-controls">
@@ -72,23 +73,290 @@
       </div>
     </section>
 
-    <!-- MENU LIST & CATEGORY FILTER -->
-    <section class="section">
+    <!-- QUICK CATEGORY ANCHORS -->
+    <nav class="menu-nav-bar" aria-label="Menu Sections Navigation">
+      <div class="container">
+        <div class="menu-nav-links">
+          <a href="#signature-bowls" class="menu-nav-link">🍣 Signature Bowls</a>
+          <a href="#starters" class="menu-nav-link">🥟 Starters &amp; Bites</a>
+          <a href="#build-your-own" class="menu-nav-link">🥗 Build Your Own</a>
+          <a href="#desserts-drinks" class="menu-nav-link">🍵 Desserts &amp; Drinks</a>
+          <a href="#chef-combos" class="menu-nav-link">☀️ Chef Combos</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =========================================================
+    SECTION 1: SIGNATURE POKE BOWLS
+    ========================================================= -->
+    <section class="section signature-section" id="signature-bowls">
       <div class="container">
         <div class="section-head reveal">
           <div class="eyebrow">
-            Choose your foundation
+            Chef's Masterpieces
           </div>
           <h2>
-            Start with the flavor you want.
+            Signature Poke Bowls
           </h2>
           <p class="muted">
-            Filter the menu to explore bases, proteins, toppings and sauces.
+            Carefully balanced, chef-crafted bowls featuring sashimi-grade seafood, fresh produce, and scratch-made glazes.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <!-- BOWL 1 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-gold">Top Rated ⭐</span>
+              <img src="assets/images/signature-salmon.jpg" alt="Truffle Ponzu Salmon Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Truffle Salmon Bowl</h3>
+                <span class="signature-price">$16.49</span>
+              </div>
+              <p class="signature-ingredients">
+                Atlantic Salmon • Organic Quinoa &amp; Greens • Hass Avocado • Steamed Edamame • Truffle Ponzu
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">520 kcal • High Protein</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Truffle Salmon Bowl" data-price="16.49" data-img="assets/images/signature-salmon.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOWL 2 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-orange">Chef Pick 🔥</span>
+              <img src="assets/images/signature-tuna.jpg" alt="Spicy Ahi Fusion Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Spicy Ahi Fusion</h3>
+                <span class="signature-price">$17.29</span>
+              </div>
+              <p class="signature-ingredients">
+                Yellowfin Ahi Tuna • Jasmine Rice • Ripe Mango • Jalapeño Crunch • Spicy Sriracha Mayo
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">580 kcal • Spicy</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Spicy Ahi Fusion" data-price="17.29" data-img="assets/images/signature-tuna.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOWL 3 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-green">100% Vegan 🌱</span>
+              <img src="assets/images/signature-goddess.jpg" alt="Zen Green Goddess Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Green Goddess</h3>
+                <span class="signature-price">$13.99</span>
+              </div>
+              <p class="signature-ingredients">
+                Glazed Sesame Tofu • Baby Kale &amp; Brown Rice • Roasted Pepitas • Avocado Herb Drizzle
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">440 kcal • Plant Based</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Green Goddess Bowl" data-price="13.99" data-img="assets/images/signature-goddess.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOWL 4 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-orange">House Favorite 🔥</span>
+              <img src="assets/images/food-chili-salmon.jpg" alt="Fiery Chili Salmon Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Fiery Chili Salmon</h3>
+                <span class="signature-price">$16.00</span>
+              </div>
+              <p class="signature-ingredients">
+                Salmon Sashimi • Warm Brown Rice • Shaved Radish • Edamame • Crispy Shallots • Chili Ponzu
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">490 kcal • 38g Protein</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Fiery Chili Salmon Bowl" data-price="16.00" data-img="assets/images/food-chili-salmon.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOWL 5 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-green">Lean &amp; Clean ⚡</span>
+              <img src="assets/images/food-lime-chicken.jpg" alt="Zesty Lime Chicken Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Citrus Lime Chicken</h3>
+                <span class="signature-price">$14.50</span>
+              </div>
+              <p class="signature-ingredients">
+                Grilled Herb Chicken • Cilantro Rice • Charred Sweet Corn • Sweet Peppers • Creamy Tahini
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">510 kcal • 44g Protein</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Citrus Lime Chicken Bowl" data-price="14.50" data-img="assets/images/food-lime-chicken.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BOWL 6 -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-gold">Crisp &amp; Fresh 🥑</span>
+              <img src="assets/images/food-garden-crunch.jpg" alt="Rainbow Garden Crunch Bowl" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Rainbow Garden Crunch</h3>
+                <span class="signature-price">$13.75</span>
+              </div>
+              <p class="signature-ingredients">
+                Organic Tofu • Shredded Red Cabbage • Pickled Carrots • Sesame Crunch • Ginger Miso
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">410 kcal • 19g Protein</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Rainbow Garden Crunch Bowl" data-price="13.75" data-img="assets/images/food-garden-crunch.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+    SECTION 2: STARTERS
+    ========================================================= -->
+    <section class="section" id="starters">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">
+            Small Plates &amp; Sharing
+          </div>
+          <h2>
+            Starters &amp; Appetizers
+          </h2>
+          <p class="muted">
+            Warm, crispy, and refreshing bites to wake up your palate before your bowl.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <!-- STARTER 1: EDAMAME -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-green">Gluten-Free 🌿</span>
+              <img src="assets/images/starter-edamame.jpg" alt="Steamed Sea Salt Edamame" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Steamed Edamame</h3>
+                <span class="signature-price">$5.49</span>
+              </div>
+              <p class="signature-ingredients">
+                Young green soybeans steamed to order in pod, finished with coarse flaky sea salt.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">180 kcal • Vegan</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Steamed Edamame" data-price="5.49" data-img="assets/images/starter-edamame.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- STARTER 2: GYOZA -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-orange">Crispy &amp; Savory 🥟</span>
+              <img src="assets/images/starter-gyoza.jpg" alt="Crispy Pan-Seared Gyoza" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Crispy Gyoza (5 pcs)</h3>
+                <span class="signature-price">$7.99</span>
+              </div>
+              <p class="signature-ingredients">
+                Golden pan-seared Japanese dumplings with scallions and tangy sesame chili soy dipping sauce.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">320 kcal • House Special</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Crispy Gyoza (5 pcs)" data-price="7.99" data-img="assets/images/starter-gyoza.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- STARTER 3: SEAWEED SALAD -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-green">100% Vegan 🌱</span>
+              <img src="assets/images/starter-seaweed.jpg" alt="Sesame Wakame Seaweed Salad" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Wakame Seaweed Salad</h3>
+                <span class="signature-price">$6.25</span>
+              </div>
+              <p class="signature-ingredients">
+                Marinated tender Japanese seaweed with toasted sesame seeds and light sweet-tangy rice vinegar.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">120 kcal • Nutrient Rich</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Wakame Seaweed Salad" data-price="6.25" data-img="assets/images/starter-seaweed.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- STARTER 4: POKE NACHOS -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-gold">Shareable Plate 🔥</span>
+              <img src="assets/images/food-chili-salmon.jpg" alt="Ahi Poke Wonton Nachos" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Poke Wonton Nachos</h3>
+                <span class="signature-price">$9.50</span>
+              </div>
+              <p class="signature-ingredients">
+                Crispy wonton chips topped with fresh diced tuna, avocado cubes, jalapeño, and spicy unagi drizzle.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">460 kcal • Great to Share</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Poke Wonton Nachos" data-price="9.50" data-img="assets/images/food-chili-salmon.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+    SECTION 3: BUILD YOUR OWN INGREDIENTS
+    ========================================================= -->
+    <section class="section" id="build-your-own" style="background:var(--surface-2);">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">
+            Custom Creations
+          </div>
+          <h2>
+            Build Your Own Ingredients
+          </h2>
+          <p class="muted">
+            Explore our foundations, premium proteins, fresh toppings and house scratch dressings.
           </p>
         </div>
 
         <div class="menu-filter">
-          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn active" type="button" data-filter="all">All Ingredients</button>
           <button class="filter-btn" type="button" data-filter="base">Bases</button>
           <button class="filter-btn" type="button" data-filter="protein">Proteins</button>
           <button class="filter-btn" type="button" data-filter="topping">Toppings</button>
@@ -152,13 +420,13 @@
             <img src="assets/images/menu-lime-chicken.jpg" alt="Grilled chicken" loading="lazy">
             <div class="menu-card-body">
               <div class="menu-card-top">
-                <h3>Lime Chicken Bowl</h3>
-                <span class="price">$14.50</span>
+                <h3>Lime Chicken Portion</h3>
+                <span class="price">$5.50</span>
               </div>
               <p class="muted">
                 Grilled chicken finished with lime, herbs and cracked pepper.
               </p>
-              <button type="button" class="btn btn-add-cart" data-name="Lime Chicken Bowl" data-price="14.50" data-img="assets/images/menu-lime-chicken.jpg">
+              <button type="button" class="btn btn-add-cart" data-name="Lime Chicken Portion" data-price="5.50" data-img="assets/images/menu-lime-chicken.jpg">
                 + Add to Cart
               </button>
             </div>
@@ -169,13 +437,13 @@
             <img src="assets/images/menu-sesame-tofu.jpg" alt="Tofu bowl" loading="lazy">
             <div class="menu-card-body">
               <div class="menu-card-top">
-                <h3>Sesame Tofu Bowl</h3>
-                <span class="price">$13.50</span>
+                <h3>Sesame Tofu Portion</h3>
+                <span class="price">$4.50</span>
               </div>
               <p class="muted">
                 Crisp-edged tofu glazed with sesame and savory aromatics.
               </p>
-              <button type="button" class="btn btn-add-cart" data-name="Sesame Tofu Bowl" data-price="13.50" data-img="assets/images/menu-sesame-tofu.jpg">
+              <button type="button" class="btn btn-add-cart" data-name="Sesame Tofu Portion" data-price="4.50" data-img="assets/images/menu-sesame-tofu.jpg">
                 + Add to Cart
               </button>
             </div>
@@ -186,13 +454,13 @@
             <img src="assets/images/menu-chili-salmon.jpg" alt="Salmon" loading="lazy">
             <div class="menu-card-body">
               <div class="menu-card-top">
-                <h3>Chili Salmon Bowl</h3>
-                <span class="price">$16.00</span>
+                <h3>Chili Salmon Portion</h3>
+                <span class="price">$6.50</span>
               </div>
               <p class="muted">
                 Tender salmon with a bright chili-lime glaze.
               </p>
-              <button type="button" class="btn btn-add-cart" data-name="Chili Salmon Bowl" data-price="16.00" data-img="assets/images/menu-chili-salmon.jpg">
+              <button type="button" class="btn btn-add-cart" data-name="Chili Salmon Portion" data-price="6.50" data-img="assets/images/menu-chili-salmon.jpg">
                 + Add to Cart
               </button>
             </div>
@@ -207,7 +475,7 @@
                 <span class="price">$1.50</span>
               </div>
               <p class="muted">
-                Creamy avocado for a rich, smooth contrast.
+                Creamy sliced avocado for a rich, smooth contrast.
               </p>
               <button type="button" class="btn btn-add-cart" data-name="Avocado Portion" data-price="1.50" data-img="assets/images/menu-avocado.jpg">
                 + Add to Cart
@@ -220,11 +488,11 @@
             <img src="assets/images/menu-pickled-onion.jpg" alt="Fresh toppings" loading="lazy">
             <div class="menu-card-body">
               <div class="menu-card-top">
-                <h3>Pickled Onion</h3>
+                <h3>Pickled Red Onion</h3>
                 <span class="price">$0.75</span>
               </div>
               <p class="muted">
-                Tangy pink onions that wake up the whole bowl.
+                Tangy house-pickled pink onions that wake up every flavor.
               </p>
               <button type="button" class="btn btn-add-cart" data-name="Pickled Onion Side" data-price="0.75" data-img="assets/images/menu-pickled-onion.jpg">
                 + Add to Cart
@@ -241,7 +509,7 @@
                 <span class="price">$4.99</span>
               </div>
               <p class="muted">
-                Creamy tahini brightened with citrus and herbs.
+                Creamy tahini brightened with citrus, garlic and fresh herbs.
               </p>
               <button type="button" class="btn btn-add-cart" data-name="Citrus Tahini Bottle" data-price="4.99" data-img="assets/images/menu-citrus-tahini.jpg">
                 + Add to Cart
@@ -252,8 +520,113 @@
       </div>
     </section>
 
+    <!-- =========================================================
+    SECTION 4: DESSERTS & DRINKS
+    ========================================================= -->
+    <section class="section" id="desserts-drinks">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">
+            Sweet Finishes &amp; Cold Brews
+          </div>
+          <h2>
+            Desserts &amp; Drinks
+          </h2>
+          <p class="muted">
+            Handcrafted artisanal sips and plant-based desserts to complete your dining experience.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <!-- DESSERT 1: CHIA PUDDING -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-gold">Plant-Based 🥭</span>
+              <img src="assets/images/dessert-chia-pudding.jpg" alt="Tropical Mango Coconut Chia Pudding" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Mango Chia Pudding</h3>
+                <span class="signature-price">$6.50</span>
+              </div>
+              <p class="signature-ingredients">
+                Overnight coconut milk chia pudding layered with ripe mango purée, toasted coconut flakes and fresh mint.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">280 kcal • Gluten-Free</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Mango Chia Pudding" data-price="6.50" data-img="assets/images/dessert-chia-pudding.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DESSERT 2: MOCHI TRIO -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-purple">Trio Pack ✨</span>
+              <img src="assets/images/dessert-mochi.jpg" alt="Artisanal Mochi Ice Cream Trio" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Mochi Ice Cream Trio</h3>
+                <span class="signature-price">$5.99</span>
+              </div>
+              <p class="signature-ingredients">
+                Soft Japanese sweet rice dough filled with premium ice cream: Uji Matcha, Sweet Strawberry, and Mango.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">260 kcal • Sweet Treat</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Mochi Ice Cream Trio" data-price="5.99" data-img="assets/images/dessert-mochi.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DRINK 1: HIBISCUS YUZU TEA -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-orange">Zero Sugar 🌺</span>
+              <img src="assets/images/drink-yuzu-tea.jpg" alt="Iced Hibiscus Yuzu Sun Tea" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Iced Hibiscus Yuzu Tea</h3>
+                <span class="signature-price">$4.75</span>
+              </div>
+              <p class="signature-ingredients">
+                Cold-brewed organic hibiscus blossoms, Japanese yuzu citrus splash, fresh garden mint, and raw agave.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">45 kcal • Refreshing</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Iced Hibiscus Yuzu Tea" data-price="4.75" data-img="assets/images/drink-yuzu-tea.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DRINK 2: MATCHA OAT LATTE -->
+          <article class="signature-card card-hover reveal">
+            <div class="signature-img-wrap">
+              <span class="badge-tag badge-green">Pure Energy 🍵</span>
+              <img src="assets/images/drink-matcha-latte.jpg" alt="Ceremonial Iced Matcha Oat Latte" loading="lazy">
+            </div>
+            <div class="signature-body">
+              <div class="signature-title-wrap">
+                <h3>Iced Matcha Oat Latte</h3>
+                <span class="signature-price">$5.50</span>
+              </div>
+              <p class="signature-ingredients">
+                First-harvest Uji ceremonial green matcha hand-whisked and poured over creamy barista oat milk.
+              </p>
+              <div class="signature-footer">
+                <span class="signature-cal">160 kcal • Organic</span>
+                <button type="button" class="btn btn-primary btn-add-cart" data-name="Iced Matcha Oat Latte" data-price="5.50" data-img="assets/images/drink-matcha-latte.jpg" style="min-width:auto; height:38px; padding:0 16px; font-size:12.5px;">+ Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- INSPIRATION COMBOS -->
-    <section class="section bowl-builder">
+    <section class="section bowl-builder" id="chef-combos">
       <div class="container">
         <div class="section-head reveal">
           <div class="eyebrow">
@@ -297,6 +670,103 @@
               + Add to Cart ($16.49)
             </button>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+    MENU TESTIMONIALS
+    ========================================================= -->
+    <section class="section testimonial-section" id="menu-reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Diner Favorites</div>
+          <h2>What Bowl Lovers Are Saying</h2>
+          <p class="muted" style="color:rgba(255,255,255,.8)">Real feedback from guests on our signature bowls, portions, and handcrafted dressings.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="quote-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“The Truffle Salmon signature bowl is unbelievable. The salmon is cut into generous, silky cubes and the truffle ponzu is balanced without being overwhelming.”</p>
+            <div class="person">
+              <img class="avatar" src="assets/images/avatar-maya.jpg" alt="Reviewer Sarah" loading="lazy">
+              <strong>Sarah L.</strong>
+              <span style="font-size:12px; color:rgba(255,255,255,.7)">Truffle Salmon Enthusiast</span>
+            </div>
+          </article>
+          <article class="quote-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“Being vegan, finding a poke spot with satisfying plant protein is rare. The sesame-crusted tofu with citrus tahini and edamame is packed with clean energy.”</p>
+            <div class="person">
+              <img class="avatar" src="assets/images/avatar-jordan.jpg" alt="Reviewer David" loading="lazy">
+              <strong>David M.</strong>
+              <span style="font-size:12px; color:rgba(255,255,255,.7)">Plant-Based Regular</span>
+            </div>
+          </article>
+          <article class="quote-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“The Ahi Wonton Nachos starter paired with the Spicy Ahi Fusion bowl is my Friday treat. Fresh, crispy, and the spicy shoyu has the perfect chili kick.”</p>
+            <div class="person">
+              <img class="avatar" src="assets/images/avatar-priya.jpg" alt="Reviewer Chloe" loading="lazy">
+              <strong>Chloe W.</strong>
+              <span style="font-size:12px; color:rgba(255,255,255,.7)">Weekly Pickup Customer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+    MENU FAQ SECTION
+    ========================================================= -->
+    <section class="section faq-section" id="menu-faqs">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Ordering Questions</div>
+          <h2>Menu &amp; Ingredient FAQs</h2>
+          <p class="muted">Quick answers about our portions, allergen tags, and customization choices.</p>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>Can I customize every part of my bowl?</span>
+              <span class="faq-icon-toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes! In store or via our Custom Builder, you select 1–2 bases (Jasmine rice, heirloom brown rice, or fresh greens), your choice of protein portion, unlimited fresh vegetable mix-ins, house-crafted dressings, and crunchy toppings.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Are all your sauces and dressings gluten-free?</span>
+              <span class="faq-icon-toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Most of our sauces—including Citrus Tahini, Wasabi Lime Mayo, Truffle Ponzu, and Sesame Ginger Shoyu—use 100% naturally fermented, certified gluten-free tamari. Every sauce lists allergen tags clearly on our menu and digital boards.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Can I request sauces on the side or light dressing?</span>
+              <span class="faq-icon-toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Absolutely. When building your bowl at the counter or leaving an online note, you can specify light dressing, extra dressing, or have your sauce packed in a recyclable side container.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Are sides and starters available for takeout?</span>
+              <span class="faq-icon-toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. All appetizers, including Sea Salt Edamame, Crispy Gyoza, Sesame Wakame Salad, and Poke Wonton Nachos, are freshly prepared and packaged in heat-retaining eco-friendly containers for takeout and delivery.</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -401,6 +871,8 @@
             <a href="index.html">Home 1 — Custom Builder</a>
             <a href="home2.html">Home 2 — Fresh Variety</a>
             <a href="menu.html">Full Bowl Menu</a>
+            <a href="about.html">About Bowl &amp; Bloom</a>
+            <a href="about.html#team">Meet the Culinary Team</a>
             <a href="index.html#signature">Chef's Signature Bowls</a>
             <a href="menu.html?filter=protein">Protein Choices</a>
             <a href="menu.html?filter=sauce">Handcrafted Sauces</a>
@@ -411,12 +883,12 @@
         <div>
           <div class="footer-title">Nutrition &amp; Info</div>
           <div class="footer-links">
+            <a href="about.html#philosophy">Our Food Philosophy</a>
+            <a href="about.html#why-choose-us">Why Choose Us</a>
             <a href="nutrition.html">Calorie &amp; Macro Guide</a>
             <a href="nutrition.html">Plant-Based Options</a>
             <a href="nutrition.html">Allergen Information</a>
-            <a href="contact.html">Sourcing Guarantee</a>
             <a href="contact.html">Ordering FAQs</a>
-            <a href="contact.html">Catering Enquiries</a>
           </div>
         </div>
 
@@ -459,6 +931,13 @@
       </div>
     </div>
   </footer>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button type="button" class="scroll-up-btn" id="scrollUpBtn" aria-label="Scroll to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
 
   <script src="js/main.js"></script>
 </body>

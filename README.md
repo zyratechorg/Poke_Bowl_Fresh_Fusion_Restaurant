@@ -9,6 +9,7 @@ Poke_Bowl_Fresh_Fusion_Restaurant/
 ├── index.html          # Home 1: Build Your Bowl (Hero, Interactive Builder, Featured Food, 4 Steps, Signature Creations, Testimonials)
 ├── home2.html          # Home 2: Eat Bright (Hero Alt, Running Marquee, Fresh Features, Story Grid, Metrics, CTA)
 ├── menu.html           # Menu: Interactive Category Filter (Bases, Proteins, Toppings, Sauces), Inspiration Combos
+├── about.html          # About: Our Story, Food Philosophy (4 Pillars & Filter), Why Choose Us Comparison, Meet the Team, Core Values
 ├── nutrition.html      # Nutrition: Macro stats, full ingredient nutrition breakdown table, customization advice
 ├── locations.html      # Locations: 3 Storefront locations, hours, and live embedded OpenStreetMap viewer
 ├── contact.html        # Contact: Interactive Order Enquiry Form with validation, head office details, FAQs, and map

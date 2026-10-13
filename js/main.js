@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   window.addEventListener("resize", function () {
-    if (window.innerWidth > 1024) {
+    if (window.innerWidth > 991) {
       closeMenu();
     }
   });
@@ -546,4 +546,121 @@ document.addEventListener("DOMContentLoaded", function () {
       }, 1500);
     });
   }
+
+  /* =========================================================
+     HOME 2 HERO DISH SWITCHER
+     ========================================================= */
+  const dishTabs = document.querySelectorAll(".dish-tab");
+  const heroDishImg = document.getElementById("hero2DishImage");
+  const heroDishBadge = document.getElementById("hero2DishBadge");
+  const heroDishName = document.getElementById("hero2DishName");
+  const heroDishMeta = document.getElementById("hero2DishMeta");
+  const heroDishDesc = document.getElementById("hero2DishDesc");
+  const heroQuickAdd = document.getElementById("hero2QuickAdd");
+
+  if (dishTabs.length > 0 && heroDishImg) {
+    dishTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        dishTabs.forEach(function (t) {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+
+        // Smooth transition animation
+        heroDishImg.style.opacity = "0.2";
+        heroDishImg.style.transform = "scale(0.96)";
+        if (heroDishName) heroDishName.style.opacity = "0.2";
+        if (heroDishDesc) heroDishDesc.style.opacity = "0.2";
+
+        setTimeout(function () {
+          const name = tab.dataset.name;
+          const badge = tab.dataset.badge;
+          const cal = tab.dataset.cal;
+          const protein = tab.dataset.protein;
+          const price = tab.dataset.price;
+          const desc = tab.dataset.desc;
+          const img = tab.dataset.img;
+
+          heroDishImg.src = img;
+          heroDishImg.alt = name;
+          if (heroDishBadge) heroDishBadge.textContent = badge;
+          if (heroDishName) heroDishName.textContent = name;
+          if (heroDishMeta) {
+            heroDishMeta.innerHTML =
+              '<span class="meta-tag">' + cal + '</span>' +
+              '<span class="meta-dot">•</span>' +
+              '<span class="meta-tag">' + protein + '</span>' +
+              '<span class="meta-dot">•</span>' +
+              '<span class="meta-price">$' + price + '</span>';
+          }
+          if (heroDishDesc) heroDishDesc.textContent = desc;
+
+          if (heroQuickAdd) {
+            heroQuickAdd.dataset.name = name + " Bowl";
+            heroQuickAdd.dataset.price = price;
+            heroQuickAdd.dataset.img = img;
+            heroQuickAdd.setAttribute("aria-label", "Add " + name + " Bowl to cart");
+          }
+
+          heroDishImg.style.opacity = "1";
+          heroDishImg.style.transform = "";
+          if (heroDishName) heroDishName.style.opacity = "1";
+          if (heroDishDesc) heroDishDesc.style.opacity = "1";
+        }, 160);
+      });
+    });
+  }
+
+  /* =========================================================
+     SCROLL UP / BACK TO TOP BUTTON
+     ========================================================= */
+  let scrollUpBtn = document.getElementById("scrollUpBtn");
+
+  // Dynamically inject if not already present in the DOM
+  if (!scrollUpBtn) {
+    scrollUpBtn = document.createElement("button");
+    scrollUpBtn.type = "button";
+    scrollUpBtn.className = "scroll-up-btn";
+    scrollUpBtn.id = "scrollUpBtn";
+    scrollUpBtn.setAttribute("aria-label", "Scroll to top");
+    scrollUpBtn.title = "Scroll to top";
+    scrollUpBtn.innerHTML =
+      '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<polyline points="18 15 12 9 6 15"></polyline>' +
+      '</svg>';
+    document.body.appendChild(scrollUpBtn);
+  }
+
+  function handleScrollProgress() {
+    const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+    if (scrollY > 320) {
+      scrollUpBtn.classList.add("visible");
+    } else {
+      scrollUpBtn.classList.remove("visible");
+    }
+  }
+
+  let isScrollTicking = false;
+  window.addEventListener("scroll", function () {
+    if (!isScrollTicking) {
+      window.requestAnimationFrame(function () {
+        handleScrollProgress();
+        isScrollTicking = false;
+      });
+      isScrollTicking = true;
+    }
+  }, { passive: true });
+
+  scrollUpBtn.addEventListener("click", function () {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? "auto" : "smooth"
+    });
+  });
+
+  handleScrollProgress();
 });
+
